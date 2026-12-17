@@ -2,6 +2,8 @@
 
 ## What is Lumen?
 
+Lume is pretty cool
+
 Lumen is a personal iOS app built exclusively for TJ. It combines Apple Health data (sleep, heart rate, activity) with manually captured screen time data into a single daily dashboard. The core purpose is to surface correlations between phone habits and physical wellbeing — e.g. "You slept worse on nights you used Instagram after midnight." It is not a public product and will never be published to the App Store.
 
 ---
